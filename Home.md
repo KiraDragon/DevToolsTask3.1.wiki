@@ -1,7 +1,7 @@
 # Team & Title Details
 Team members:
 * Wong Jun Jie (101215892)
-* (Name) (Id)
+* Karyn Chong Huei Xien (101215944)
 * (Name) (Id)
 
 Title of Game: Flappy Bird
