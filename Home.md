@@ -10,7 +10,7 @@ Title of Game: Flappy Bird
 Flappy Bird is a 2D side scrolling arcade game that is launched by dotGears, a Vietnamese game development company. The game is the creation of one Dong Nguyen, a video-game artist and programmer. Flappy Bird was released in 2013 and blossomed into popularity in 2014, and was the most downloaded application on the AppStore and Google Playstore at the time. It has since been pulled down from both the AppStore and Google Playstore by the creator. In the game you play as a bird named: Faby, in which you jump over pipes and collect coins to add to your score, trying to beat your previous score, which gives it the arcade element. The target platform of the game is smartphones as during the time, smartphone gaming was on the rise due to the convenience. The visual and audio style of the game can be described as 2D-retro, with the player sprite being a 2D pixel-based yellow bird, and the jumping, coin collecting, and game over sound effect(SFX) sounds 8-bit. 
   
 # Game screens and Flow
-![](file:///C:/Users/Karyn%20Chong%20HX/Pictures/Screenshots/Screenshot%20(152).png)
+![TheGameScreen](file:///C:/Users/Karyn%20Chong%20HX/Downloads/For_Wiki.png)
 
 # User Interface
 # Gameplay
