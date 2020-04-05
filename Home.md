@@ -29,6 +29,8 @@ Once the game starts, it would show the Gameplay screen, which is two pipes, one
 If Flappy Bird ends up knocking into the pipes, the game ends, showing the user their score and the Game Over screen. If the user had a new high score, the game would notify the user and add it as the new high score. The player has the choice to replay the game or check the leader board for the top scores.  
 
 # Gameplay
+In this game, there are only two moves that player can make, tap the screen or not to tap the screen. It sounds simple right? When the game start, a Flappy Bird will show up on the screen. The Flappy Bird will move through the screen by using its "momentum". If the Flappy Bird bumps into the big green pipe or drop onto the ground, the game is over. Player needs to tap the screen to make the Flappy Bird flap its wing to fly upward a small distance or not tap it to let the Flappy Bird drop downwards continuously to dodge the pipe. Every time the Flappy Bird move through the hole between the pipes, you get 1 score. The score is shown on the top of the screen. 
+
 # Assets 
 1. Bird Sprite
 * The image for the player sprite. 
