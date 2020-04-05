@@ -24,7 +24,7 @@ Flappy Bird is a 2D side scrolling arcade game that is launched by dotGears, a V
 # User Interface
 The main menu screen is the first screen the user sees when the game is start up. The screen shows the title of the game, the 'Flappy Bird', and two buttons which are the Play and Leader Board buttons. The game has a pixelated design. Tapping on the Play button would start the game, while tapping on the Leader Board button would show the high scores of the game. 
 
-Once the game starts, it would show the Gameplay screen. Which is two pipes, one coming from the top and one coming from the bottom, the goal of the game is to make Flappy Bird fly through the hole between the two pipes. When the user taps on the screen, Flappy Bird would fly upwards slightly, if the screen remains untapped, Flappy Bird would go downwards. Every time Flappy Bird flies through the hole, the score gets added one point. 
+Once the game starts, it would show the Gameplay screen, which is two pipes, one coming from the top and one coming from the bottom, and the player, which is the bird. The goal of the game is to make Flappy Bird fly in between the two pipes. When the user taps on the screen, Flappy Bird would fly upwards slightly, if the screen remains untapped, Flappy Bird would go downwards. Every time Flappy Bird flies through the hole, the score gets added one point. 
 
 If Flappy Bird ends up knocking into the pipes, the game ends, showing the user their score and the Game Over screen. If the user had a new high score, the game would notify the user and add it as the new high score. The player has the choice to replay the game or check the leader board for the top scores.  
 
